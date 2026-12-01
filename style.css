@@ -1,8 +1,16 @@
+header{
+    text-align: right;
+    font-size: 45px;
+   background: linear-gradient(90deg, #DA291C, #F4E400, #007A33);
+}
+a{
+    color: rgb(255, 240, 240);
+}
 h1{
     font-size: 60px;
     text-align: center;
-    color: #3e7423;
-    background: linear-gradient(90deg, #DA291C, #F4E400, #007A33);
+    color: #5cab34;
+    background-color:#447223;
     border-radius: 50px;
 }
 img{
